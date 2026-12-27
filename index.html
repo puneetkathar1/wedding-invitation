@@ -256,8 +256,6 @@ const G=(t,id,a,s)=>`<${t}Gradient id="${id}" ${a}>${s.map(([o,c])=>`<stop offse
 function palace(w,h,lt){
   const cx=w/2,x0=w*.06+6,x1=w-x0,aw=x1-x0,ys=h*.4,top=h*.1,ah=ys-top,bs=h*.96,sg=h*.028;
   const arch=d=>`M${f(x0+d)} ${f(bs)}V${f(ys)}C${f(x0+d)} ${f(ys-ah*.55)} ${f(cx-aw*.2)} ${f(top+d+ah*.22)} ${f(cx)} ${f(top+d)}C${f(cx+aw*.2)} ${f(top+d+ah*.22)} ${f(x1-d)} ${f(ys-ah*.55)} ${f(x1-d)} ${f(ys)}V${f(bs)}`;
-  const gp=`M0 0Q${f(cx)} ${f(2*sg)} ${w} 0`,fs=w*.0022;
-  const ft=(x,a)=>`<use href="#ft" transform="translate(${f(x)} ${f(h-8)}) rotate(${a}) scale(${f(fs)})"/>`;
   const cr=(x,y,a)=>`<use href="#lo" transform="translate(${x} ${y}) rotate(${a}) scale(1.15)"/>`;
   let s=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><defs>`
    +G('linear','bg','x1="0" y1="0" x2="0" y2="1"',[[0,'#FFFCF7'],[1,'#edf3f8']])
@@ -267,8 +265,7 @@ function palace(w,h,lt){
    +`</defs><rect width="${w}" height="${h}" fill="url(#bg)"/>`;
   if(lt===1)s+=`<rect x="10" y="10" width="${w-20}" height="${h-20}" rx="3" fill="none" stroke="#C9A55C" stroke-width="1"/><rect x="15" y="15" width="${w-30}" height="${h-30}" rx="2" fill="none" stroke="#C9A55C" stroke-width=".5" opacity=".7"/>`+cr(10,10,135)+cr(w-10,10,225)+cr(w-10,h-10,315)+cr(10,h-10,45);
   
-  else s+=`<rect width="${w}" height="${h}" fill="url(#jl)" opacity=".07"/><path d="${arch(0)}Z" fill="url(#in)"/><path d="${arch(0)}" fill="none" stroke="#C9A55C" stroke-width="1.6"/><path d="${arch(6)}" fill="none" stroke="#C9A55C" stroke-width=".6" opacity=".8"/><path d="${arch(11)}" fill="none" stroke="#C9A55C" stroke-width="2" stroke-dasharray="0 6" stroke-linecap="round" opacity=".75"/><path d="M${f(x0)} ${f(bs)}H${f(x1)}" stroke="#C9A55C" stroke-width="1.2"/><use href="#lo" transform="translate(${f(cx)} ${f(top-4)}) scale(1.3)"/>`
-   +`<path d="${gp}" fill="none" stroke="#F2A31B" stroke-width="6" stroke-dasharray="0 10" stroke-linecap="round"/><path d="${gp}" fill="none" stroke="#FFD25A" stroke-width="3" stroke-dasharray="0 10" stroke-dashoffset="-5" stroke-linecap="round"/>`;
+  else s+=`<rect width="${w}" height="${h}" fill="url(#jl)" opacity=".07"/><path d="${arch(0)}Z" fill="url(#in)"/><path d="${arch(0)}" fill="none" stroke="#C9A55C" stroke-width="1.6"/><path d="${arch(6)}" fill="none" stroke="#C9A55C" stroke-width=".6" opacity=".8"/><path d="${arch(11)}" fill="none" stroke="#C9A55C" stroke-width="2" stroke-dasharray="0 6" stroke-linecap="round" opacity=".75"/><path d="M${f(x0)} ${f(bs)}H${f(x1)}" stroke="#C9A55C" stroke-width="1.2"/>`;
   return s+'</svg>';
 }
             const BW=Math.min(innerWidth<=480?innerWidth-10:innerWidth,680),BH=innerHeight;
