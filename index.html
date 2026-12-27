@@ -165,6 +165,14 @@
     .reception>*{max-width:100%;}
     .reception .section-title{width:100%;padding-inline:8px;font-size:clamp(1.8rem,8vw,3rem);line-height:1.15;overflow-wrap:anywhere}
     .reception>p:not(.eyebrow){padding-inline:8px;overflow-wrap:anywhere}
+    .pooja-note{width:min(100%,460px);margin:14px auto 0;padding:12px 16px;border:1px solid #b6945277;border-radius:15px;background:linear-gradient(145deg,#fffaf3,#efe2d0);color:var(--ink);box-shadow:0 8px 18px #54273510}
+    .pooja-note strong,.pooja-note span{display:block}
+    .pooja-note span{font:600 9px/1.7 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--wine)}
+    .pooja-note strong{font:11px/1.8 var(--sans);color:var(--ink)}
+    .pooja-note p{margin:2px 0 0;font:italic 12px/1.5 var(--serif);color:var(--soft)}
+    #events{padding-right:14px}
+    #events .event-card{border:1px solid #d8b86b;border-radius:20px}
+    #events .event-card:after{inset:11px;border:1px solid #e2c879aa;border-radius:10px}
   </style>
 </head>
 <body class="book-locked">
@@ -203,12 +211,12 @@
       <div class="scratch-heart"><svg width="0" height="0" aria-hidden="true"><defs><clipPath id="heartClip" clipPathUnits="objectBoundingBox"><path d="M.5,.94 C.39,.83 .04,.59 .04,.34 C.04,.08 .35,-.03 .5,.19 C.65,-.03 .96,.08 .96,.34 C.96,.59 .61,.83 .5,.94Z"/></clipPath></defs></svg><div class="scratch-under"><div class="scratch-copy"><div class="medallion"><svg class="divine-mark" viewBox="0 0 100 100" aria-hidden="true"><use href="#divine-ganpati-mark"/></svg></div><p class="eyebrow">A DAY TO CELEBRATE</p><h3>22 · 02 · 2027</h3><p>Monday, 22 February 2027</p><p>Sports Club, Tilhari, Jabalpur</p></div></div><canvas class="scratch-canvas" id="scratch" role="button" tabindex="0" aria-label="Scratch the heart to reveal the wedding date"></canvas></div>
       <p class="scratch-instruction" id="scratchHint">Use your finger to scratch away the gold</p><div class="countdown scratch-countdown" id="countdown" aria-live="off"></div><button class="btn" id="calendar">Add to calendar</button>
     </section>
-    <section class="page" id="festivities"><p class="eyebrow">The celebrations unfold</p><h2 class="section-title">Wedding Festivities</h2><svg class="title-rosette" aria-hidden="true"><use href="#invitation-rosette"></use></svg><p class="section-note">All the celebrations, together in one place</p>
+    <section class="page" id="festivities"><p class="eyebrow">The celebrations unfold</p><h2 class="section-title">Wedding Festivities</h2><svg class="title-rosette" aria-hidden="true"><use href="#invitation-rosette"></use></svg><p class="section-note">All the celebrations, together in one place</p><aside class="pooja-note"><span>Matrika Poojan · Saturday, 20 February 2027</span><strong>5:00 PM onwards · Nij Niwas</strong><p>A close, homely family pooja</p></aside>
       <div class="carousel events" id="events">
-        <article class="event-card"><div class="scene"><span>🌼</span></div><div class="event-info"><h3>Mandap &amp; Haldi</h3><p>Sunday, 21 February 2027<br>11:00 AM onwards<br>Sports Club, Tilhari, Jabalpur</p><p class="dress">✦ An auspicious beginning to the celebrations ✦</p></div></article>
+        <article class="event-card"><div class="scene"><span>🌼</span></div><div class="event-info"><h3>Mandapachadan &amp; Haldi</h3><p>Sunday, 21 February 2027<br>11:00 AM onwards<br>Sports Club, Tilhari, Jabalpur</p><p class="dress">✦ An auspicious beginning to the celebrations ✦</p></div></article>
         <article class="event-card"><div class="scene"><span>💃</span></div><div class="event-info"><h3>Sangeet Sandhya</h3><p>Sunday, 21 February 2027<br>7:30 PM onwards<br>Sports Club, Tilhari, Jabalpur</p><p class="dress">✦ An evening of music, dance &amp; joy ✦</p></div></article>
-        <article class="event-card"><div class="scene"><span>🌿</span></div><div class="event-info"><h3>Poolside Carnival</h3><p>Monday, 22 February 2027<br>12:00 PM onwards<br>Sports Club, Tilhari, Jabalpur</p><p class="dress">✦ An afternoon of laughter by the water ✦</p></div></article>
-        <article class="event-card"><div class="scene"><span>🥁</span></div><div class="event-info"><h3>Baraat Welcome &amp; Milni</h3><p>Monday, 22 February 2027<br>7:30 PM onwards · Followed by Swaruchi Bhoj<br>Sports Club, Tilhari, Jabalpur</p><p class="dress">✦ Welcoming the groom with music &amp; celebration ✦</p></div></article>
+        <article class="event-card"><div class="scene"><span>🌿</span></div><div class="event-info"><h3>Poolside Carnival</h3><p>Monday, 22 February 2027<br>10:00 AM–1:00 PM sharp<br>Sports Club, Tilhari, Jabalpur</p><p class="dress">✦ An afternoon of laughter by the water ✦</p></div></article>
+        <article class="event-card"><div class="scene"><span>🥁</span></div><div class="event-info"><h3>Baraat Welcome &amp; Milni</h3><p>Monday, 22 February 2027<br>7:30 PM onwards<br>Followed by Swaruchi Bhoj &amp; Aashirwad Samaroh<br>Sports Club, Tilhari, Jabalpur</p><p class="dress">✦ Welcoming the groom with music &amp; celebration ✦</p></div></article>
         <article class="event-card"><div class="scene"><span>🔥</span></div><div class="event-info"><h3>Panigrahan Sanskar</h3><p>Saat Phere (Bhanwar)<br>Monday, 22 February 2027 · 11:30 PM onwards<br>Sports Club, Tilhari, Jabalpur</p><p class="dress">✦ Sacred vows beneath the wedding fire ✦</p></div></article>
       </div>
     </section>
